@@ -28,4 +28,7 @@ A Sunday walking challenge is another idea worth testing, since Sunday had the l
 
 I completed this project as part of the Google Data Analytics Professional Certificate using the Fitbit Fitness Tracker Data shared by Möbius on Kaggle. The sample covers one month in 2016, and some users had incomplete records. The findings can guide experiments, but their relevance to Bellabeat customers needs testing.
 
+## Completion Certificate
+- [Certificate](Google Data Analytics Capstone_Complete a Case Study.pdf)
+
 **Author:** Yashi Govil
